@@ -1,0 +1,46 @@
+airbnb:
+  outputs:
+    dev:
+      type: snowflake
+      account: sddgzoz-cq85554
+      user: dbt_beeso
+
+      role: TRANSFORM
+      private_key: |
+        -----BEGIN ENCRYPTED PRIVATE KEY-----
+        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
+        -----END ENCRYPTED PRIVATE KEY-----
+      private_key_passphrase: beeso
+
+      database: AIRBNB
+      schema: DEV
+      threads: 1
+      warehouse: COMPUTE_WH
+  target: dev
